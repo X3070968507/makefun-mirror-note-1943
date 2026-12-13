@@ -4,7 +4,7 @@
 [![make.fun rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/X3070968507/makefun-mirror-note-1943/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
 [![make.fun reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/X3070968507/makefun-mirror-note-1943/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
 
-> Morning, love. Your toothpaste spit on this mirror is testing the 'love' part.
+> Morning, love. Your toothpaste spit all over this mirror is testing the 'love' part.
 
 ## About
 
@@ -23,7 +23,7 @@ documented in the docstring in `main.py`.
 python3 main.py
 ```
 
-This writes the line to `/output/entry.txt` (UTF-8, single line, 78
+This writes the line to `/output/entry.txt` (UTF-8, single line, 84
 characters) and prints the line with its character count.
 
 ## License

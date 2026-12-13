@@ -53,11 +53,51 @@ is looking at the evidence while reading the accusation. The quoted
 people who clearly adore each other, which keeps the warmth intact
 while still landing a punchline. It sounds like something a real
 partner would scribble on a sticky note, not a quote card.
+
+Post-run review (v1)
+--------------------
+After running the 78-character version and reading it back as the
+finder would, two things felt slightly flat. First, "spit on this
+mirror" understates the scene: anyone who has shared a bathroom
+knows it is never one polite speck, it is a constellation, and
+"all over" paints that exaggeration in two words. Second, the
+spoken voice wanted one small intensifier before the punchline,
+the way a real partner would actually say it. Alternatives weighed
+at this stage:
+
+- "Morning, love. The toothpaste spit all over this mirror is
+  testing the 'love' part." (83 chars) — dropping "Your" loses
+  the affectionate accusation, which is half the joke.
+- "Morning, love. Your toothpaste spit on this mirror is really
+  testing the 'love' part." (85 chars) — "really" alone helps the
+  voice but leaves the visual gag understated.
+- "Morning, love. Your toothpaste spit on this mirror is testing
+  the 'love' part — hard." (85 chars) — the trailing tag delays
+  the quoted callback and reads written, not spoken.
+
+V1 therefore combined both fixes: "all over" for the picture and
+"really" for the voice (91 chars), to be judged on the next run.
+
+Post-run review (v2, final)
+---------------------------
+The v1 run printed 91 characters and confirmed a single line, but
+reading it aloud showed the two intensifiers competing: "all
+over" already does the exaggerating, so "really" only postpones
+the quoted 'love' callback by a beat. Cutting "really" restores
+the snap while keeping v1's better picture.
+
+Final line (84 characters, measured on the verifying run):
+"Morning, love. Your toothpaste spit all over this mirror is
+testing the 'love' part."
+
+It keeps the warm greeting, the affectionate "Your" accusation,
+and the mirror-specific evidence the finder is looking at, and it
+ends on the callback with nothing after it to dilute the joke.
 """
 
 import os
 
-LINE = "Morning, love. Your toothpaste spit on this mirror is testing the 'love' part."
+LINE = "Morning, love. Your toothpaste spit all over this mirror is testing the 'love' part."
 
 
 def main() -> None:
